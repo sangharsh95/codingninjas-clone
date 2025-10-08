@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/codingninjas-clone/static/css/main.15dececd.css",
+    "main.js": "/codingninjas-clone/static/js/main.2685a62f.js",
+    "index.html": "/codingninjas-clone/index.html",
+    "main.15dececd.css.map": "/codingninjas-clone/static/css/main.15dececd.css.map",
+    "main.2685a62f.js.map": "/codingninjas-clone/static/js/main.2685a62f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.15dececd.css",
+    "static/js/main.2685a62f.js"
+  ]
+}
